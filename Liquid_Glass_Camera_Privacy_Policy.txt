@@ -1,0 +1,112 @@
+PRIVACY POLICY – LIQUID GLASS CAMERA
+
+Effective Date: November 30, 2026
+Application Name: Liquid Glass Camera
+Developer: Independent Developer
+Platform: Android
+
+1. INTRODUCTION
+
+Welcome to Liquid Glass Camera.
+
+Your privacy is important to us. This Privacy Policy explains how Liquid Glass Camera accesses, collects, uses, stores, and protects information when you use the application.
+
+By using Liquid Glass Camera, you acknowledge this Privacy Policy.
+
+2. INFORMATION WE MAY PROCESS
+
+Depending on the features you use, the application may process:
+
+- Camera access, to capture photographs and record videos.
+- Microphone access, if required for recording video with audio.
+- Photos and video access, to let you select and manage media.
+- Basic device and technical information, for application functionality, compatibility, security, and updates.
+- Feedback and bug reports that you choose to submit.
+- An anonymous Firebase user identifier, where Firebase Authentication is used.
+- Prompts or other content that you voluntarily submit to AI-powered features.
+
+The basic camera functionality does not require you to register with a personal email address.
+
+3. CAMERA AND GALLERY PERMISSIONS
+
+The application may request camera, microphone, photos, videos, or other media permissions depending on your Android version and the features you use.
+
+These permissions are used to provide the relevant features. You can manage or revoke permissions at any time through your Android device settings.
+
+4. AI-POWERED FEATURES
+
+Liquid Glass Camera may offer AI-powered features, such as intelligent search, image-related assistance, and AI interactions.
+
+When you choose to use these features, the prompts or content you submit may be processed by third-party AI providers, including Google Gemini, depending on the feature.
+
+Third-party providers process information under their own terms and privacy policies. Avoid submitting sensitive personal information to AI features.
+
+5. FIREBASE SERVICES
+
+The application may use Google Firebase services for certain functions, including:
+
+- Firebase Authentication for anonymous authentication.
+- Cloud Firestore for feedback and application-related information.
+- Firebase-based application update management.
+- Administrative and security-related functions.
+
+Information handled by these services is subject to Google's applicable terms and privacy practices.
+
+Google Privacy Policy:
+https://policies.google.com/privacy
+
+6. DATA SHARING
+
+We do not sell users' personal information.
+
+Information may be processed by service providers when needed to operate application features, including Google Firebase and integrated AI providers such as Google Gemini.
+
+We do not intentionally share users' personal information for advertising purposes.
+
+7. DATA STORAGE AND SECURITY
+
+We take reasonable steps to protect information processed through the application. These may include authentication, database security rules, and access restrictions for administrative services.
+
+However, no method of electronic storage or internet transmission can be guaranteed to be completely secure.
+
+8. DATA RETENTION AND DELETION
+
+Information is retained only for as long as reasonably necessary for the relevant application functions, security, or applicable legal requirements.
+
+To ask about or request deletion of information associated with your use of the application or submitted feedback, contact the developer using the details below.
+
+Some information may remain temporarily in backups or records where technically or legally necessary.
+
+9. CHILDREN'S PRIVACY
+
+The application is not intended to knowingly collect personal information from children without appropriate authorization.
+
+If you believe a child has provided personal information inappropriately, please contact the developer.
+
+10. THIRD-PARTY SERVICES
+
+Some application features rely on third-party services. Those services operate under their own terms and privacy policies. We encourage users to review the policies of services they choose to use.
+
+11. YOUR CONTROLS
+
+You can manage or revoke application permissions through Android Settings. You can also choose not to use optional AI features and contact the developer with privacy or data-deletion questions.
+
+12. CHANGES TO THIS POLICY
+
+This Privacy Policy may be updated when application features, service providers, or legal requirements change. The latest version will be made available through the location where this policy is published.
+
+13. CONTACT
+
+Application: Liquid Glass Camera
+Developer: Independent Android Developer
+Email: [YOUR DEVELOPER EMAIL]
+
+Please replace the placeholder above with a monitored developer email address before publishing.
+
+---
+
+IMPORTANT PUBLISHING NOTE
+
+This document is a draft and must accurately reflect the app's actual behaviour. Before publishing, verify what data the app and its SDKs collect, whether photos or videos are uploaded or processed off-device, the exact Firebase data stored, and the data-deletion process. Update this policy if any statement does not match the implementation.
+
+Thank you for using Liquid Glass Camera.
